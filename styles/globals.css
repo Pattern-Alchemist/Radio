@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-cosmic-background text-cosmic-text font-sans antialiased;
+}
+
+a {
+  @apply text-cosmic-copper;
+}
+
+.card-surface {
+  @apply bg-cosmic-surface/80 backdrop-blur border border-cosmic-muted/40 rounded-2xl;
+}
+
+.glass-panel {
+  background: linear-gradient(130deg, rgba(5, 8, 14, 0.7) 0%, rgba(27, 35, 51, 0.6) 100%);
+  border: 1px solid rgba(218, 138, 60, 0.16);
+  box-shadow: 0 0 30px rgba(27, 166, 137, 0.15);
+}
+
+.gradient-ring {
+  background: radial-gradient(circle at top, rgba(186, 115, 51, 0.35), rgba(5, 8, 14, 0.05));
+}
+
+.badge {
+  @apply inline-flex items-center gap-1 rounded-full border border-cosmic-aurora/30 bg-cosmic-muted/40 px-3 py-1 text-xs uppercase tracking-[0.2em];
+}

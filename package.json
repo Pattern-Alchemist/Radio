@@ -1,0 +1,53 @@
+{
+  "name": "astrokalki",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "test:a11y": "vitest run --config vitest.a11y.config.ts",
+    "test:e2e": "playwright test",
+    "generate:openapi": "node scripts/generate-openapi.js"
+  },
+  "dependencies": {
+    "@headlessui/react": "^1.7.18",
+    "@radix-ui/react-dialog": "^1.0.5",
+    "@radix-ui/react-dropdown-menu": "^2.0.6",
+    "@radix-ui/react-label": "^2.0.2",
+    "@radix-ui/react-popover": "^1.0.7",
+    "@radix-ui/react-separator": "^1.0.3",
+    "@supabase/auth-helpers-nextjs": "^0.10.0",
+    "@supabase/supabase-js": "^2.44.0",
+    "@tanstack/react-table": "^8.13.0",
+    "@total-typescript/ts-reset": "^0.5.1",
+    "clsx": "^2.1.0",
+    "lucide-react": "^0.303.0",
+    "next": "14.1.0",
+    "next-intl": "^3.14.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "swr": "^2.2.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@testing-library/jest-dom": "^6.4.2",
+    "@types/testing-library__jest-dom": "^6.0.0",
+    "autoprefixer": "^10.4.17",
+    "axe-core": "^4.7.0",
+    "@testing-library/react": "^14.2.1",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.1.0",
+    "@playwright/test": "^1.42.1",
+    "jsdom": "^24.0.0",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}
